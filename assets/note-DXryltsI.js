@@ -1,0 +1,3 @@
+var e=`
+［匯入紀錄］
+`,t=/^(來源[：入體]|\[護家來源核對|傳篩總表第\d+列：|體檢缺項：|陽明補件：|原表(體檢日|入住日|備註)：|\d{4}-\d{2}-\d{2} 使用者確認)/m;function n(n){let r=n??``,i=r.indexOf(e);if(i>=0)return{user:r.slice(0,i).trim(),imported:r.slice(i+8)};if(t.test(r)){let e=[...r.matchAll(/^原表備註：(.*)$/gm)].map(e=>e[1].trim()).filter(e=>e&&!/^\[\d{1,2}\/\d{1,2}\/\d{4}/.test(e));return{user:[...new Set(e)].join(`；`),imported:r}}return{user:r.trim(),imported:``}}function r(t,n){let r=t.trim();return n?`${r}${e}${n}`:r}var i=e=>n(e).user;export{n,i as r,r as t};

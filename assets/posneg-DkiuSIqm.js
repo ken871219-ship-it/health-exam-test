@@ -1,0 +1,1 @@
+function e(e){return e?/^\(?\s*[-－]\s*\)?|陰性|negative|non-?reac|not found|no growth|未發現|未檢出/i.test(e)?`陰性`:/^\(?\s*[+＋]|陽性|positive|reactive/i.test(e)?`陽性`:e:``}export{e as t};

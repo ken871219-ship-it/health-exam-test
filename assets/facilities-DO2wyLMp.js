@@ -1,0 +1,1 @@
+function e(e,t){return t?[t,...e.filter(e=>e.parent_id===t).map(e=>e.id)]:[]}var t=(e,t)=>e.find(e=>e.id===t)?.parent_id??t,n=(e,t)=>!!e.for_residents||t.some(t=>t.parent_id===e.id&&t.for_residents);export{n,t as r,e as t};

@@ -1,0 +1,1 @@
+function e(e){return e===1||e===2?1:e===3?2:e===4?3:e===5?4:e===6?5:6}function t(e,t){let n=e??``;return/業務負責人|機構主任|主任|院長|機構長/.test(n)?1:/護理|護士/.test(n)?2:/照顧服務員|照服/.test(n)?t===`foreign`||/外籍|外/.test(n)?4:3:/社工/.test(n)?5:6}var n=(e,t)=>!e&&!t?0:e?t?e.trim().toUpperCase().localeCompare(t.trim().toUpperCase(),`en`,{numeric:!0}):-1:1;export{e as n,t as r,n as t};

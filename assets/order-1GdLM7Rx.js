@@ -1,0 +1,1 @@
+function e(e){return e===1||e===2?1:e===3?2:e===4?3:e===5?4:e===6?5:6}var t=(e,t)=>!e&&!t?0:e?t?e.trim().toUpperCase().localeCompare(t.trim().toUpperCase(),`en`,{numeric:!0}):-1:1;export{e as n,t};
